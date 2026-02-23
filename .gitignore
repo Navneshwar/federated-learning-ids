@@ -1,0 +1,191 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/
+*.streamlit
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+!analysis.ipynb
+
+# Model files (optional - keep if you want to track models)
+# unsw_federated_model.pkl
+# models/*.pkl
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.json
+*.db
+*.sqlite
+data/
+!data/README.md
+
+# Logs
+logs/
+*.log
+*.err
+*.out
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Project specific
+screenshots/
+archive/
+temp/
+test_*.py
+
+# Secrets
+*.pem
+*.key
+*.crt
+secrets/
+
+# Large files
+*.pkl
+*.h5
+*.onnx
+*.pb
+!unsw_federated_model.pkl  # Include the main model
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Streamlit secrets
+secrets.toml
+.streamlit/secrets.toml
+
+# Caches
+.cache/
+*.cache
+*.pyc
+
+# Reports
+reports/
+*.html
+*.xml
+*.json
+!package.json
+!requirements.json
+
+# Notebook checkpoints
+*.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyPI
+*.egg
+*.egg-info/
+dist/
+build/
+
+# pyenv
+.python-version
+
+# celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# profiling data
+*.prof
+*.pstats
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+!*.ipynb
